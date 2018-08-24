@@ -58,3 +58,5 @@
 	       - help,     Show this help
        ```
 2. Create a separate Django Web project to be deployed by the above Ansible project to target EC2 instance. Here is the project link: https://github.com/maochuanli/spark-aws-webapp
+   * / or /index URL to server the web page for users to upload a file into the bucket
+   * /upload URL to process the uploaded files and then redirect the request back to /index URL
