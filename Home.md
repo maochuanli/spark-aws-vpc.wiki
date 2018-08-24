@@ -22,7 +22,7 @@
 5. Execute the Ansible task for Set up the EC2 instance, the Apache web server and the Django web application
    * `$> ~/spark-aws-vpc/run.sh setupweb`
 
-6. Access the new web server with the given domain name: [http://guo.place], the request will be automatially redirected by apache to a secure connection [https://guo.place]
+6. Access the new web server with the given domain name: [http://guo.place](http://guo.place), the request will be automatially redirected by apache to a secure connection https://guo.place
 
 7. Execute the Ansible task for destroying everyting
    * `$> ~/spark-aws-vpc/run.sh destroy`
