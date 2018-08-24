@@ -36,6 +36,7 @@
       * Create a security group to allow http, https and ssh access to the EC2 machine
       * Create a temporary keypair and download it locally
       * At last, create an EC2 instance with given image ID and associate it to the above subnet
+   * DestroyVPC.yml - the playbook to destroy all resources created by above playbook in a reversed order
    * SetupWeb.yml - the playbook to control the created EC2 instance with the generated instance public IP address. 
       * Update hostname with the given hostname
       * Reboot OS
